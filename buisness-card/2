@@ -1,0 +1,30 @@
+body {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.container {
+  display: block;
+  width: 600px;
+  margin: auto;
+  background: #eae0d5;
+  text-align: center;
+
+}
+
+.profile-picture {
+  display: inline-block;
+  width: 200px;
+  height: 200px;
+  margin: 20px;
+  border: 1px solid #22333b;
+  border-radius: 50%;
+}
+
+.text {
+  display: inline;
+  color: #22333b;
+  font-family: "Nosifer", sans-serif;
+  font-style: normal;
+  width: 20px;
+}
